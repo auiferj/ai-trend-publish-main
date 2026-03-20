@@ -396,7 +396,7 @@ export class WeixinArticleWorkflow
           const title = await this.summarizer.generateTitle(
             processedContents.map((c) => c.title).join(" | "),
           ).then((t) => {
-            t = `${new Date().toLocaleDateString()} AI速递 | ${t}`;
+            t = `${new Date().toLocaleDateString()} AI | ${t}`;
             return t.slice(0, 64);
           });
 
@@ -405,7 +405,7 @@ export class WeixinArticleWorkflow
             .getGenerator(ImageGeneratorType.ALIWANX_POSTER);
           const imageUrl = await imageGenerator.generate({
             title: title.split(" | ")[1].trim().slice(0, 30),
-            sub_title: new Date().toLocaleDateString() + " AI速递",
+            sub_title: new Date().toLocaleDateString() + " AI",
             prompt_text_zh: `科技前沿资讯 | 人工智能新闻 | 每日AI快报 - ${
               title.split(" | ")[1].trim().slice(0, 30)
             }`,

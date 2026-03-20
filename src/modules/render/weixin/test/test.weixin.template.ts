@@ -118,7 +118,7 @@ async function renderAndSavePreview() {
 
   //   const publishResult = await weixinPublish.publish(
   //     html,
-  //     `${new Date().toLocaleDateString()} AI速递 | Test`,
+  //     `${new Date().toLocaleDateString()} AI | Test`,
   //     "Test",
   //     "SwCSRjrdGJNaWioRQUHzgF68BHFkSlb_f5xlTquvsOSA6Yy0ZRjFo0aW9eS3JJu_"
   //   );

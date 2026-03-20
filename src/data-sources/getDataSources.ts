@@ -15,10 +15,16 @@ type SourceConfig = Record<NewsPlatform, SourceItem[]>;
 // 本地源配置
 export const sourceConfigs: SourceConfig = {
   firecrawl: [
-    { identifier: "https://news.ycombinator.com/" },
+    //{ identifier: "https://news.ycombinator.com/" }, // 原有的 Hacker News
+    //{ identifier: "https://techcrunch.com/category/artificial-intelligence/" }, // TechCrunch的AI板块，优质科技媒体报道
+    { identifier: "https://www.theverge.com/ai-artificial-intelligence" }, // The Verge的AI专区
+    //{ identifier: "https://paperswithcode.com/" }, // 用于追踪最新热门AI论文和开源实现
   ],
   twitter: [
-    { identifier: "https://x.com/OpenAIDevs" },
+    //{ identifier: "https://x.com/OpenAIDevs" }, // 原有的 OpenAI 开发者号
+    //{ identifier: "https://x.com/OpenAI" }, // OpenAI 官方账号
+    //{ identifier: "https://x.com/sama" }, // OpenAI CEO Sam Altman
+    //{ identifier: "https://x.com/AndrewYNg" }, // AI 领域权威吴恩达教授
   ],
 } as const;
 
